@@ -10,7 +10,7 @@
 
 ***
 
-
+Puedes descargar estos programas grabados en un DSK [aquí](dsk/Amstrad-Manual-Usuario.dsk).
 
 ### Rebotes
 

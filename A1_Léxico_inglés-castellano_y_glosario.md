@@ -501,7 +501,7 @@ Entre otras acepciones, conjunto de componentes electrónicos que realizan las o
 
 ### Logical device / Dispositivo lógico 
 
-La representación de un dispositivo puede no coincidir con su forma física. Por ejemplo, el dispositivo lógico LST de CP/M puede ser asignado a la puerta Centronics, pero también a la pantalla del monitor. 
+La representación de un dispositivo puede no coincidir con su forma física. Por ejemplo, el dispositivo lógico **LST** de CP/M puede ser asignado a la puerta Centronics, pero también a la pantalla del monitor. 
 
 ### LOGO 
 

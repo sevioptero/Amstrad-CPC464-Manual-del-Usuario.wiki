@@ -345,7 +345,7 @@ Número que se representa, manipula y almacena con la coma decimal en la posici�
 
 ### Floppy disc 
 
-Véase [Disc](#disc-disk-disco). 
+Véase [Disc](#disc-disk--disco). 
 
 ### Flowchart / Ordinograma 
 

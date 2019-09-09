@@ -437,7 +437,7 @@ Número sin parte decimal.
 
 ### Integrated circuit / Circuito integrado 
 
-Conjunto de componentes electrónicos miniaturizados, grabados en una pastilla de silicio. (Véase también [Chip](chip-pastilla).) 
+Conjunto de componentes electrónicos miniaturizados, grabados en una pastilla de silicio. (Véase también [Chip](chip--pastilla).) 
 
 ### Intelligent terminal / Terminal inteligente 
 

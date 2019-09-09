@@ -137,7 +137,7 @@ Un problema no previsto en un programa: puede ir desde una "característica ines
 
 ### Bus 
 
-Grupo de conexiones, internas al ordenador o de entrada/salida, por las que se transmite información acerca del estado de la UCP, de la RAM o de cualquier otra parte del hardware. EL bus del CPC464 es accesible a través del zócalo EXPANSIÓN que está en la cara posterior del ordenador. 
+Grupo de conexiones, internas al ordenador o de entrada/salida, por las que se transmite información acerca del estado de la UCP, de la RAM o de cualquier otra parte del hardware. EL bus del CPC464 es accesible a través del zócalo **EXPANSIÓN** que está en la cara posterior del ordenador. 
 
 ### Byte / Byte, octeto.
 

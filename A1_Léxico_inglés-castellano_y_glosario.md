@@ -861,7 +861,7 @@ Técnica de programación lógica y premeditada con la que se escriben programas
 
 ### Sub-routine
 
-Véase [Routine, rutina](#routine-rutina). 
+Véase [Routine, rutina](#routine--rutina). 
 
 ### Syntax error / Error de sintaxis 
 

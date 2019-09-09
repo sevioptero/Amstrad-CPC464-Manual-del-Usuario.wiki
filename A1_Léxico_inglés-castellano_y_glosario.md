@@ -253,7 +253,7 @@ Valor que el ordenador supone en ausencia de otra especificación por parte del 
 
 ### Delimiter 
 
-Véase [Separator](#separator-/-separador). 
+Véase [Separator](#separator--separador). 
 
 ### Diagnostic / Diagnóstico 
 

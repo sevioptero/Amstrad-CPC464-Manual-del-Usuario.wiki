@@ -921,7 +921,7 @@ Un dato o grupo de datos puede ser identificado en un programa mediante un nombr
 
 ### Warm start / Arranque en caliente 
 
-Es el que se realiza cuando se pulsa [CTRL] [C] en CP/M. Reinicializa el subsistema de disco y devuelve el control al modo directo de consola de CP/M. 
+Es el que se realiza cuando se pulsa **[CTRL] [C]** en CP/M. Reinicializa el subsistema de disco y devuelve el control al modo directo de consola de CP/M. 
 
 ### Wildcard character / Símbolo comodín 
 
